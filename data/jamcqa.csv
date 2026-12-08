@@ -1,0 +1,4 @@
+environment,correct,total,accuracy_pct
+"Ryzen AI Max+ 395, Qwen4-35B-A3B + Gufo (Q4)",1244,2309,53.88
+"DGX Spark, Qwen4-35B-A3B (FP8)",1265,2309,54.79
+"DGX Spark, Qwen3.8-Flash-Next (NVFP4)",1491,2309,64.57

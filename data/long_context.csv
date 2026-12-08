@@ -1,0 +1,13 @@
+engine,test,input_tokens,time_to_answer_s,prefill_tok_s,decode_tok_s,correct,peak_vram_gib
+Gufo,ledger ~515K,514934,249,,,3/3,
+Gufo,ledger ~1.035M,1034948,647,,,3/3,
+Strata v0.2.28 (tuned),ledger ~515K,514934,752,,,3/3,
+llama.cpp Vulkan,ledger ~515K,514934,1417.12,364.72,21.43,3/3,37.32
+llama.cpp Vulkan,ledger ~1.035M,1034948,4000.56,259.97,10.49,3/3,53.15
+llama.cpp HIP,ledger ~515K,514934,2212.95,233.88,11.29,3/3,36.28
+llama.cpp HIP,ledger ~1.035M,1034948,8083.32,128.53,6.5,3/3,49.74
+Flash-Next + Strata (daily),filler keys 512K,515090,528,,,3/3,
+Qwen4 + Strata (defaults),filler keys 512K,515060,1699.38,303.5,28.0,3/3,31.17
+Qwen4 + Gufo,filler keys 512K,515060,234,,,3/3,
+Qwen4 + Strata (defaults),filler keys 1M,1035060,5036,205.7,18.7,3/3,37.08
+Qwen4 + Gufo,filler keys 1M,1035060,609,1702.4,84.3,3/3,54.07

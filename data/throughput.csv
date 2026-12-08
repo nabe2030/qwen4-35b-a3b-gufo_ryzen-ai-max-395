@@ -1,0 +1,25 @@
+engine,concurrency,aggregate_output_tok_s,ttft_first_content_median_ms,tpot_median_ms,completed
+llama.cpp HIP,1,42.48,267.21,22.06,200/200
+llama.cpp HIP,2,64.9,376.33,28.06,200/200
+llama.cpp HIP,4,88.01,507.31,41.0,200/200
+llama.cpp HIP,8,100.62,672.76,72.51,200/200
+llama.cpp HIP,16,118.77,797.91,121.06,200/200
+llama.cpp HIP,32,122.29,1176.01,224.66,200/200
+llama.cpp Vulkan,1,45.49,326.59,20.28,200/200
+llama.cpp Vulkan,2,63.97,473.81,27.94,200/200
+llama.cpp Vulkan,4,84.38,556.24,42.1,200/200
+llama.cpp Vulkan,8,99.58,722.22,74.46,200/200
+llama.cpp Vulkan,16,86.72,1011.2,171.08,200/200
+llama.cpp Vulkan,32,98.17,1436.19,289.69,200/200
+Gufo (1 GPU session),1,80.18,165.12,13.38,200/200
+Gufo (1 GPU session),2,80.55,2048.99,13.91,200/200
+Gufo (1 GPU session),4,80.66,7777.9,28.98,200/200
+Gufo (1 GPU session),8,80.83,19351.84,98.82,200/200
+Gufo (1 GPU session),16,80.13,40587.8,233.21,200/200
+Gufo (1 GPU session),32,80.42,82073.76,480.83,200/200
+vLLM ROCm (FP8),1,16.09,468.98,59.58,200/200
+vLLM ROCm (FP8),2,25.59,,,200/200
+vLLM ROCm (FP8),4,33.74,,,200/200
+vLLM ROCm (FP8),8,38.35,982.44,199.7,200/200
+vLLM ROCm (FP8),16,53.59,1247.39,283.0,200/200
+vLLM ROCm (FP8),32,66.66,,,200/200

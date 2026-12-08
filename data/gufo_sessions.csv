@@ -1,0 +1,3 @@
+gpu_sessions,ledger_correct,long_request_s,short_completed_before_long_finished,short_ttft_during_prefill_median_s,short_completion_during_prefill_median_s,peak_vram_gib
+1,3/3,248.47,0/10,124.418,124.514,43.71
+2,3/3,259.19,10/10,1.228,1.969,41.83

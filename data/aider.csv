@@ -1,0 +1,4 @@
+setup,pass_first_attempt,pass_within_2_attempts,exercises
+"Ryzen AI Max+ 395, Qwen4-35B-A3B + Gufo (thinking high)",50,135,225
+"DGX Spark, Qwen4-35B-A3B (thinking high)",45,139,225
+"DGX Spark, Qwen3.8-Flash-Next (earlier run)",73,128,225
