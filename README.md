@@ -2,7 +2,7 @@
 
 **Benchmarks with llama.cpp (HIP / Vulkan) and vLLM ROCm, up to one million tokens of context**
 
-Japanese version (Qiita): [Qwen4-35B-A3B を AMD Ryzen AI Max+ 395 でベンチマーク対決](https://qiita.com/nabe2030/items/bff6bdb492437a9252f1)
+Japanese version (Qiita): <https://qiita.com/nabe2030/items/bff6bdb492437a9252f1>
 
 ## TL;DR
 
@@ -322,6 +322,7 @@ Aggregated results are in [`data/`](data/):
 - `long_context.csv`: long-context tests (input tokens, time to answer, prefill and decode tok/s, correct answers)
 - `gufo_sessions.csv`: Gufo with one and two GPU sessions
 - `aider.csv`, `jamcqa.csv`: model capability results
+- `scripts/make_figures.py`: regenerates the figures in `figures/`. Values are embedded in the script; run it from the repository root.
 
 ## License
 
