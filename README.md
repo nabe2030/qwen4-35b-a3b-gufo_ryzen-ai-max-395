@@ -314,6 +314,10 @@ What an engine cannot change is the model's capability. Qwen4-35B-A3B passed mor
 
 On this machine, I will run Qwen4-35B-A3B on Gufo with two GPU sessions for long-document work and everyday questions, pass documents as files where possible, and check the resulting files with tests or cross-checks. For questions that need Japanese knowledge, I will keep Flash-Next in the mix.
 
+## GembaBench: agentic server-operations tasks
+
+We also compared Qwen4-35B-A3B + Gufo with Qwen3.8-Flash-Next + Strata on [GembaBench](https://github.com/nabe2030/gembabench), a hands-on benchmark of server audit, forensics, upgrade planning, upgrades, containment, and code fixes run through OpenCode. Flash-Next + Strata scored 5 points higher on the sum of medians (161 vs. 156 of 166), mainly on the audit and forensics tasks, while Gufo was faster on 4 of 6 tasks. See [GEMBABENCH.md](GEMBABENCH.md) for the full report.
+
 ## Data
 
 Aggregated results are in [`data/`](data/):
@@ -323,6 +327,7 @@ Aggregated results are in [`data/`](data/):
 - `gufo_sessions.csv`: Gufo with one and two GPU sessions
 - `aider.csv`, `jamcqa.csv`: model capability results
 - `scripts/make_figures.py`: regenerates the figures in `figures/`. Values are embedded in the script; run it from the repository root.
+- `scripts/make_figures_gembabench.py`: regenerates the GembaBench figures (`figures/gembabench_*.png`) in the same way.
 
 ## License
 
