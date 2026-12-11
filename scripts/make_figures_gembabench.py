@@ -5,6 +5,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+import matplotlib.patheffects as pe
 from matplotlib.patches import Rectangle
 
 plt.rcParams["font.family"] = "DejaVu Sans"
@@ -79,6 +80,12 @@ def fig_times():
         ax.bar(x + off, [v / 60 for v in vals], w - 0.04, color=col, label=name)
         for xi, v in zip(x + off, vals):
             ax.text(xi, v / 60 + 0.8, f"{v // 60}:{v % 60:02d}", ha="center", va="bottom", fontsize=9.5, color=INK)
+    for i in range(6):
+        win_g = g[i] < s[i]
+        xi = x[i] + (-w / 2 if win_g else w / 2); v = min(g[i], s[i])
+        ax.text(xi, max(v / 60 - 4.6, v / 120), "Win!", ha="center", va="center", fontsize=12.5, color="#ffd21f",
+                weight="bold", style="italic", rotation=22, zorder=5,
+                path_effects=[pe.withStroke(linewidth=2.6, foreground="#3a2a00")])
     ax.set_xticks(x, tasks, fontsize=10); ax.tick_params(axis="x", colors=INK, length=0); ax.tick_params(axis="y", colors=SUB, length=0)
     ax.set_ylim(0, 56); ax.set_ylabel("wall time (min)", color=SUB)
     for sp in ("top", "right"): ax.spines[sp].set_visible(False)
@@ -86,7 +93,7 @@ def fig_times():
     ax.grid(axis="y", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
     ax.set_title("Wall time per task (median of 3 runs)", loc="left", fontsize=13.5, color=INK, pad=28, weight="bold")
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.0), ncol=2, frameon=False, fontsize=10.5)
-    fig.text(0.01, 0.01, "Labels are min:sec. Shorter is better. T3 includes the plan and its revision.", fontsize=9, color=SUB)
+    fig.text(0.01, 0.01, "Labels are min:sec. Win! = shorter median. Gufo 4 tasks, Strata 2. Sum of medians: Gufo 2:39:16, Strata 3:10:30.", fontsize=9, color=SUB)
     fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig("figures/gembabench_times_median.png")
 
 
